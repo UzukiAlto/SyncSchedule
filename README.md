@@ -3,7 +3,7 @@
 ## 開発者
 
 [![Uzuki Alto](https://img.shields.io/badge/Uzuki_Alto-121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uzukialto)  
-[![Misoshiru11](https://img.shields.io/badge/kete113-121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Misoshiru11)
+[![Misoshiru11](https://img.shields.io/badge/Misoshiru11-121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Misoshiru11)
 
 ## 概要
 
