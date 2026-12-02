@@ -3,7 +3,7 @@
 ## 開発者
 
 [![Uzuki Alto](https://img.shields.io/badge/Uzuki_Alto-121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/uzukialto)  
-[![kete113](https://img.shields.io/badge/kete113-121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kete113)
+[![Misoshiru11](https://img.shields.io/badge/kete113-121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Misoshiru11)
 
 ## 概要
 
@@ -49,7 +49,7 @@ https://syncschedule.onrender.com/
 * **Uzuki Alto**
   * djangoとcssはほぼ何も知らない状態からのスタートだったので、アプリの作成と平行しての学習が大変でした。djangoは[このサイト](https://str1ng-blog.vercel.app/)を参考にしました。
   * 授業一覧画面をスマートフォンの縦画面で見たときに縦に引き伸ばされてしまい、視認性と操作性のバランスが難しかったです。
-* **kete113**
+* **Misoshiru11**
   * いちからの取り組みであったため、具体的な事が右も左もわからず、制作にあまり貢献できなかったです。
   * 今回一連の流れを掴むことができたのでこの経験を次に活かしたいです。
 
